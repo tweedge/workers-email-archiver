@@ -2,7 +2,9 @@
 
 [![license](https://img.shields.io/github/license/tweedge/workers-email-archiver)](https://github.com/tweedge/workers-email-archiver)
 [![runs on cloudflare](https://img.shields.io/badge/runs%20on-cloudflare-orange.svg)](https://developers.cloudflare.com/email-routing/email-workers/)
-[![written by](https://img.shields.io/badge/written%20by-some%20nerd-red.svg)](https://chris.partridge.tech)
+[![hey i'm tweedge](https://chris.partridge.tech/images/badges/blog.svg)](https://chris.partridge.tech)
+[![i do nerd stuff](https://chris.partridge.tech/images/badges/mastodon.svg)](https://cybersecurity.theater/@tweedge)
+[![come say hi](https://chris.partridge.tech/images/badges/bluesky.svg)](https://bsky.app/profile/tweedge.net)
 
 This is a Workers script that I use to receive email via Cloudflare Workers, compress the raw email, and store that compressed data in an S3-compatible provider for long-term archiving and analysis. It uses:
 
